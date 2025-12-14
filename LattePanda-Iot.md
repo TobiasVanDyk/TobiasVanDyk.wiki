@@ -6,6 +6,11 @@ Alongside its high-performance x86 platform, the IOTA integrates an RP2040 co-pr
 
 The picture below is with a DIY active cooler and a Rapberry Pi 5 Waveshare M.2 Hat with a Western Digital SN550 SSD added.
 
+The Active heat-sink was made from a thin 1mm thick aluminium plate the same size as the SBC board - it is thin o purpose because it can then make contact with the CPU in a flexible manner. Between the 1mm plate and the CPU is a 5mm aluminium rectangle the same size as the outline of the N150 CPU. Heatsink compound was applied between the CPU and 5mm rectangle and also between the rectangle and the plate. A 50 mm 12v fan is mounted at the top -powered from a 9v source. Six 7mm holes were made in the 1mm aluminum plate below the fan and alongside the edge of the 5mm rectangle below so that air is also forced past the top plate to the board below. The correct force to apply to the CPU from the 1mm plate is measured by the flexing of the SBC board on the non-GPIO side - a 0.5mm bending is considered sufficient force.
+
+The [**Waveshare M.2 hat**](https://www.waveshare.com/pcie-to-m.2-board-c.htm) is mounted with it PCIe flex-connector directly underneath the SBC board connector and the 4cm supplied flexi-cable was used to connect the two boards.
+
+
 ![LattePanda1](https://github.com/user-attachments/assets/67b4f74b-7ac9-4daa-8787-27dbd235d41d)
 
 
