@@ -5,3 +5,8 @@ The LattePanda IOTA is a next-generation, palm-sized x86 single-board computer d
 Alongside its high-performance x86 platform, the IOTA integrates an RP2040 co-processor for real-time I/O control, sensor interfacing, and hardware-level responsiveness. This dual-processor architecture enables reliable multitasking, offloading time-critical tasks from the main CPU. With rich connectivity—including triple USB 3.2 Gen2 ports, Gigabit Ethernet, HDMI 2.1, eDP, and multiple expansion options—the LattePanda IOTA is engineered for demanding professional workflows and flexible integration across multiple industries.
 
 
+![LattePanda1](https://github.com/user-attachments/assets/67b4f74b-7ac9-4daa-8787-27dbd235d41d)
+
+
+
+
