@@ -1,4 +1,4 @@
-##DFRobot LattePanda IOTA x86 N150, 16GB RAM / 128GB eMMC (No OS)
+## DFRobot LattePanda IOTA x86 N150, 16GB RAM / 128GB eMMC (No OS)
 
 The [**LattePanda IOTA**](https://www.robotics.org.za/DFR1227) is a next-generation, palm-sized x86 single-board computer designed for powerful embedded computing, industrial automation, robotics, and intelligent edge applications. Built around the Intel® Processor N150 and paired with 16GB LPDDR5 memory with IBECC, it delivers up to 8× the performance of the original LattePanda V1—all while maintaining the same compact 88 × 70 mm form factor for seamless upgrades and project continuity.
 
