@@ -10,6 +10,13 @@ The Active heat-sink was made from a thin 1mm thick aluminium plate the same siz
 
 The [**Waveshare M.2 hat**](https://www.waveshare.com/pcie-to-m.2-board-c.htm) is mounted with its PCIe flex-connector directly underneath the SBC board connector and the 4cm supplied flexi-cable was used to connect the two boards.
 
+Because I use the Windows 10 *Send to* for almost all file operations I replaced the installed Windows 11 with Windows 10. The few missing drivers are attached below as three zip files - strangely LattePanda does not provide a full (or even one) driver set for the LattePanda Iota.
+
+[Intel Serial IO I2C Host Controller 54E8.zip](https://github.com/user-attachments/files/24170247/Intel.Serial.IO.I2C.Host.Controller.54E8.zip)
+[goodixtouchdriver.zip](https://github.com/user-attachments/files/24170248/goodixtouchdriver.zip)
+[INTC1057 Intel Serial IO GPIO Host Controller.zip](https://github.com/user-attachments/files/24170249/INTC1057.Intel.Serial.IO.GPIO.Host.Controller.zip)
+
+
 
 ![LattePanda1](https://github.com/user-attachments/assets/67b4f74b-7ac9-4daa-8787-27dbd235d41d)
 
