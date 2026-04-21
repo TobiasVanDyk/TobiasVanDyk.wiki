@@ -4,7 +4,7 @@ The [**LattePanda IOTA**](https://www.robotics.org.za/DFR1227) is a next-generat
 
 Alongside its high-performance x86 platform, the IOTA integrates an RP2040 co-processor for real-time I/O control, sensor interfacing, and hardware-level responsiveness. This dual-processor architecture enables reliable multitasking, offloading time-critical tasks from the main CPU. With rich connectivity—including triple USB 3.2 Gen2 ports, Gigabit Ethernet, HDMI 2.1, eDP, and multiple expansion options—the LattePanda IOTA is engineered for demanding professional workflows and flexible integration across multiple industries.
 
-The bios shipped with the 16GB LattePanda IOTA has a well-known Platform key vulnerability. To remove that [**follow the instructions**](https://github.com/CERTCC/PKfail) from the [Software Engineering Institute](https://www.sei.cmu.edu/) at [Carnegie Mellon University](https://www.cmu.edu/).
+The bios shipped with the 16GB LattePanda IOTA has a well-known Platform key vulnerability. To remove that [**follow the instructions**](https://github.com/CERTCC/PKfail) from the [Software Engineering Institute](https://www.sei.cmu.edu/) at [Carnegie Mellon University](https://www.cmu.edu/). [**Mosby**](https://github.com/pbatard/Mosby) could be a solution as well.
 
 The picture below is with a DIY active cooler and a Rapberry Pi 5 Waveshare M.2 Hat with a Western Digital SN550 SSD added.
 
