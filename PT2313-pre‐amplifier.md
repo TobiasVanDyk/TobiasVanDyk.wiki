@@ -7,6 +7,7 @@ licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 ### Modifications by Tobias van Dyk (2026)
 - Added an **LCD backlight toggle** menu option to the rotary encoder interface (with assistance from Google Gemini)
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
+- Change the four bass capacitors to 180nF or 220nF - this creates a more realistic bass boost around 50Hz, for larger speakers.
 
 ### Required External Libraries (Install Separately)
 - [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C)
