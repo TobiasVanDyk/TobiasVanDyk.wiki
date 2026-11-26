@@ -1,8 +1,8 @@
 ## PT2313 Digital Audio Processor — Modified Firmware & Wiring Notes
 
-Adapted from **"More Bass Treble and Volume! With PT2313 DSP"** by **Manoj kumar**  
-(`AudioPT2313_Rotary_Youtube.ino`, [PCBWay Project](https://www.pcbway.com/project/shareproject/More_Bass_Treble_and_Volume_With_PT2313_DSP_a52edf95.html)),  
-licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Adapted from **"More Bass Treble and Volume! With PT2313 DSP"** by **Manoj Kumar**  
+AudioPT2313_Rotary_Youtube.ino [PCBWay Project](https://www.pcbway.com/project/shareproject/More_Bass_Treble_and_Volume_With_PT2313_DSP_a52edf95.html),  
+Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Modifications by Tobias van Dyk (2026)
 - Added an **LCD backlight toggle** menu option to the rotary encoder interface (with assistance from Google Gemini)
