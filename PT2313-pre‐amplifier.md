@@ -25,5 +25,6 @@ When wiring the PCB from the PCBWay project, watch out for two layout adjustment
 <img height="250" alt="preamp2" src="https://github.com/user-attachments/assets/0f3697e6-1f81-459b-aabb-05daa70adaa0" />
 
 Modified .ino attached sketch below
-[**AudioPT2313Rotary3.zip**](https://github.com/user-attachments/files/35331693/AudioPT2313Rotary3.zip)
-
+[**AudioPT2313Rotary3.zip**](https://github.com/user-attachments/files/35331693/AudioPT2313Rotary3.zip)<br>
+Enclosure Sloped Front attached
+[**Enclosure Sloped Front.zip**](https://github.com/user-attachments/files/35698582/Enclosure.Sloped.Front.for.PT2313.pre-amp.zip)
