@@ -21,6 +21,8 @@ When wiring the PCB from the PCBWay project, watch out for two layout adjustment
    Do **not** assume the square solder pad is pin 1 / `GND`. On this PCB layout, the square pad connects to **`SCL`**. Verify the full pin order (`GND`, `VCC`, `SDA`, `SCL`) against your 16x2 LCD backpack so power and ground are not reversed.
 2. **5-Pin Rotary Encoder — Swap `DT` and `CLK`:**  
    Swap the **Data (`DT`)** and **Clock (`CLK`)** lines between the PCB header and the encoder module so turning the knob **clockwise** increases volume/values rather than running anti-clockwise.
+2. **Mute and Input-Select push-buttons:**  
+   If not fitted the Arduino Nano will happily change inputs as fast as the program allows it. Fit a jumper to connect the Nano's input to the pull-down resistors.
 <img height="250" alt="preamp1" src="https://github.com/user-attachments/assets/fcbb2b25-87e6-4615-b29e-d616ced9cd1d" />
 <img height="250" alt="preamp2" src="https://github.com/user-attachments/assets/0f3697e6-1f81-459b-aabb-05daa70adaa0" />
 
