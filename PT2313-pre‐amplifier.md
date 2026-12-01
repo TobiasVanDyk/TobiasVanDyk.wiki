@@ -6,6 +6,7 @@ Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Modifications by Tobias van Dyk (2026)
 - Added an **LCD backlight toggle** menu option to the rotary encoder interface (with assistance from Google Gemini)
+- Adjusted interrupts to also work with the Nano Every.
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
 - Change the four bass capacitors to 180nF or 220nF - this creates a more realistic bass boost around 50Hz, for larger speakers.
 
@@ -15,19 +16,19 @@ Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Hardware Wiring Notes (PCB Layout Gotchas)
 
-When wiring the PCB from the PCBWay project, watch out for two layout adjustments before powering up:
+When wiring the PCB from the PCBWay project, watch out for three layout adjustments before powering up:
 
 1. **4-Pin I2C LCD Header — Square Pad is `SCL`:**  
    Do **not** assume the square solder pad is pin 1 / `GND`. On this PCB layout, the square pad connects to **`SCL`**. Verify the full pin order (`GND`, `VCC`, `SDA`, `SCL`) against your 16x2 LCD backpack so power and ground are not reversed.
 2. **5-Pin Rotary Encoder — Swap `DT` and `CLK`:**  
    Swap the **Data (`DT`)** and **Clock (`CLK`)** lines between the PCB header and the encoder module so turning the knob **clockwise** increases volume/values rather than running anti-clockwise.
 2. **Mute and Input-Select push-buttons:**  
-   If not fitted the Arduino Nano will happily change inputs as fast as the program allows it. Fit a jumper to connect the Nano's input to the pull-down resistors.
+   If not fitted the Arduino Nano will happily change inputs as fast as the program allows it. Fit a jumper to connect the Nano's D4 and D5 inputs to the 10k pull-down resistors.
 <img height="150" alt="preamp1" src="https://github.com/user-attachments/assets/fcbb2b25-87e6-4615-b29e-d616ced9cd1d" />
 <img height="150" alt="preamp2" src="https://github.com/user-attachments/assets/0f3697e6-1f81-459b-aabb-05daa70adaa0" />
 <img height="150" alt="case1a" src="https://github.com/user-attachments/assets/697819a6-d0b7-49fb-84c1-e196885d2cf0" />
 
-Modified .ino attached sketch below
+Modified -as described above, Arduino sketch attached
 [**AudioPT2313Rotary3.zip**](https://github.com/user-attachments/files/35331693/AudioPT2313Rotary3.zip)<br>
-Enclosure Sloped Front attached
+Enclosure Sloped Front attached - there is a top lid option with nor screws visible.
 [**Enclosure Sloped Front.zip**](https://github.com/user-attachments/files/35698582/Enclosure.Sloped.Front.for.PT2313.pre-amp.zip)
