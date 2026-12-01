@@ -30,5 +30,5 @@ When wiring the PCB from the PCBWay project, watch out for three layout adjustme
 
 Modified -as described above, Arduino sketch attached
 [**AudioPT2313Rotary3.zip**](https://github.com/user-attachments/files/35331693/AudioPT2313Rotary3.zip)<br>
-Enclosure Sloped Front attached - there is a top lid option with nor screws visible.
+Enclosure Sloped Front attached - there is a top lid option with no screws visible.
 [**Enclosure Sloped Front.zip**](https://github.com/user-attachments/files/35698582/Enclosure.Sloped.Front.for.PT2313.pre-amp.zip)
