@@ -23,8 +23,9 @@ When wiring the PCB from the PCBWay project, watch out for two layout adjustment
    Swap the **Data (`DT`)** and **Clock (`CLK`)** lines between the PCB header and the encoder module so turning the knob **clockwise** increases volume/values rather than running anti-clockwise.
 2. **Mute and Input-Select push-buttons:**  
    If not fitted the Arduino Nano will happily change inputs as fast as the program allows it. Fit a jumper to connect the Nano's input to the pull-down resistors.
-<img height="250" alt="preamp1" src="https://github.com/user-attachments/assets/fcbb2b25-87e6-4615-b29e-d616ced9cd1d" />
-<img height="250" alt="preamp2" src="https://github.com/user-attachments/assets/0f3697e6-1f81-459b-aabb-05daa70adaa0" />
+<img height="150" alt="preamp1" src="https://github.com/user-attachments/assets/fcbb2b25-87e6-4615-b29e-d616ced9cd1d" />
+<img height="150" alt="preamp2" src="https://github.com/user-attachments/assets/0f3697e6-1f81-459b-aabb-05daa70adaa0" />
+<img height="150" alt="case1a" src="https://github.com/user-attachments/assets/697819a6-d0b7-49fb-84c1-e196885d2cf0" />
 
 Modified .ino attached sketch below
 [**AudioPT2313Rotary3.zip**](https://github.com/user-attachments/files/35331693/AudioPT2313Rotary3.zip)<br>
