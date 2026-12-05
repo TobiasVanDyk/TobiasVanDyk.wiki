@@ -26,7 +26,7 @@ PICOLED   GPIO25   GPIO8  i2s data active - User LED
 ```
 Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35923309/PicoZeroBuildFiles.zip)
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)
-Will be integrated as an I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules without Nano MCU controller
+Will be integrated as an I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules without Nano MCU controller in two versions with the PicoZero + PCM5102A DAC, and with just the PT231x preamp.
 
 
 ### Required External Libraries (Install Separately)
