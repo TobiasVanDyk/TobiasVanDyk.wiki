@@ -19,13 +19,13 @@ DIN 	  GPIO18   GPIO29
 LCRCK 	  GPIO20   GPIO26     
 BCLK 	  GPIO21   GPIO27     
 MCLK 	  GPIO22   GPIO28 This is SCLK on the DAC
-                   Can combine all LED functions in WS2812B GPIO LED
+                   Can combine all LED functions in PicoZero WS2812B GPIO16 LED
 LED6 6    GPIO6    GPIO6  Green 48kHz 44.1kHz  use 10k resistor 
 LED7 7    GPIO7    GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
 PICOLED   GPIO25   GPIO8  i2s data active - User LED 
 ```
-Build files: [PicoZeroBuildFiles.zip](https://github.com/user-attachments/files/35923309/PicoZeroBuildFiles.zip)
-Case files: [PicoZeroCase.zip](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)
+Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35923309/PicoZeroBuildFiles.zip)
+Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)
 Will be integrated as an I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad)
 
 
