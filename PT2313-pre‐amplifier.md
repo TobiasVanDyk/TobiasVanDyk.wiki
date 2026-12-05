@@ -10,6 +10,25 @@ Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
 - Change the four bass capacitors to 180nF or 220nF - this creates a more realistic bass boost around 50Hz, for larger speakers.
 
+### Combined RP240 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 preamplifier in the same sloped front box - refer to [**DAC**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico)
+Building details as below:
+```
+PC5102A   Pico1/2  PicoZero
+------------------------------
+DIN 	  GPIO18   GPIO29        
+LCRCK 	  GPIO20   GPIO26     
+BCLK 	  GPIO21   GPIO27     
+MCLK 	  GPIO22   GPIO28 This is SCLK on the DAC
+                   Can combine all LED functions in WS2812B GPIO LED
+LED6 6    GPIO6    GPIO6  Green 48kHz 44.1kHz  use 10k resistor 
+LED7 7    GPIO7    GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
+PICOLED   GPIO25   GPIO8  i2s data active - User LED 
+```
+Build files: [PicoZeroBuildFiles.zip](https://github.com/user-attachments/files/35923309/PicoZeroBuildFiles.zip)
+Case files: [PicoZeroCase.zip](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)
+Will be integrated as an I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad)
+
+
 ### Required External Libraries (Install Separately)
 - [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C)
 - [PT2313 by sumotoy](https://github.com/sumotoy/PT2313)
