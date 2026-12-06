@@ -13,16 +13,19 @@ Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) f
 ### Combined RP240 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 preamplifier in the same sloped front box - refer to [**DAC**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico)
 Building details as below:
 ```
-PC5102A   Pico1/2  PicoZero
+PC5102A   Pico1/2    PicoZero
 ------------------------------
-DIN 	  GPIO18   GPIO29        
-LCRCK 	  GPIO20   GPIO26     
-BCLK 	  GPIO21   GPIO27     
-MCLK 	  GPIO22   GPIO28 This is SCLK on the DAC
-                   Can combine all LED functions in PicoZero WS2812B GPIO16 LED
-LED6 6    GPIO6    GPIO6  Green 48kHz 44.1kHz  use 10k resistor 
-LED7 7    GPIO7    GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
-PICOLED   GPIO25   GPIO8  i2s data active - User LED 
+DIN 	  GPIO18     GPIO29        
+LCRCK 	  GPIO20     GPIO26     
+BCLK 	  GPIO21     GPIO27     
+MCLK 	  GPIO22     GPIO28 This is SCLK on the DAC
+                     Can combine all LED functions in PicoZero WS2812B GPIO16 LED
+LED6 6    GPIO6      GPIO6  Green 48kHz 44.1kHz  use 10k resistor 
+LED7 7    GPIO7      GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
+PICOLED   GPIO25     GPIO8  i2s data active - User LED 
+
+VIN       VSYS/VBUS  5V (Note PCM5192A works 3V3 to VIN)
+GND       GND        GND
 ```
 Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35923309/PicoZeroBuildFiles.zip)
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)
