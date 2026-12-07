@@ -30,7 +30,7 @@ GND       GND        GND
 Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip)<br>
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
 
-This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules without Nano MCU controller in two versions with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
+This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
 <img height="150" alt="pt2313-1" src="https://github.com/user-attachments/assets/601f7d5f-a63e-4a90-b366-33462d210c19" />
 <img height="150" alt="pt2313-2" src="https://github.com/user-attachments/assets/212cbc38-5709-4208-a797-243e38bd6f60" />
 <img height="150" alt="pt2313-3" src="https://github.com/user-attachments/assets/64fd5f6b-2e15-4900-a53e-7ac770441ba7" />
