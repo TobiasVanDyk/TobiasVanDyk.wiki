@@ -24,7 +24,7 @@ LED6 6    GPIO6      GPIO6  Green 48kHz 44.1kHz  use 10k resistor
 LED7 7    GPIO7      GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
 PICOLED   GPIO25     GPIO8  i2s data active - User LED 
 
-VIN       VSYS/VBUS  5V (Note PCM5102A works 3V3 to VIN)
+VIN       VSYS/VBUS  5V (Note PCM5102A using ME6211 LDO is functional with 3V3 to VIN)
 GND       GND        GND
 ```
 Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip)<br>
