@@ -31,7 +31,7 @@ Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/fi
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
 
 There is also a standalone RP2350-Zero DAC as shown below with the firmware, build files and case.<br>
-[PicoZero-RP2350-DAC.zip](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)<br>
+[**PicoZero-RP2350-DAC.zip**](https://github.com/user-attachments/files/36088136/PicoZero-RP2350-DAC.zip)<br>
 <img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
 <img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
