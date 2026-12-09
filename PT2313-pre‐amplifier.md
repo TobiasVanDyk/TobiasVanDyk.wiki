@@ -31,9 +31,9 @@ Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/fi
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
 
 There is also a standalone RP2350-Zero DAC as shown below with the firmware, build files and case.<br>
-[PicoZero-RP2350-DAC.zip](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)
-<img height="250" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
-<img height="250" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
+[PicoZero-RP2350-DAC.zip](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)<br>
+<img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
+<img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
 This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
 <img height="150" alt="pt2313-1" src="https://github.com/user-attachments/assets/601f7d5f-a63e-4a90-b366-33462d210c19" />
