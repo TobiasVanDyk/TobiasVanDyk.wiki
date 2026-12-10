@@ -36,9 +36,9 @@ There is also a standalone RP2350-Zero DAC as shown below with the firmware, bui
 <img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
 This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
-<img height="150" alt="pt2313-1" src="https://github.com/user-attachments/assets/601f7d5f-a63e-4a90-b366-33462d210c19" />
-<img height="150" alt="pt2313-2" src="https://github.com/user-attachments/assets/212cbc38-5709-4208-a797-243e38bd6f60" />
-<img height="150" alt="pt2313-3" src="https://github.com/user-attachments/assets/64fd5f6b-2e15-4900-a53e-7ac770441ba7" />
+<img height="150" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
+<img height="150" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
+<img height="150" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
 
 ### Required External Libraries (Install Separately)
 - [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C)
