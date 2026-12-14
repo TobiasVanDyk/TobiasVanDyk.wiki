@@ -50,7 +50,7 @@ This will be the next I2C extension for the [**Pico Macropad**](https://github.c
 
 When wiring the PCB from the PCBWay project, watch out for four layout adjustments before powering up:
 1. **Route the 9 volt supply to the PT2313 using the previous 5 volt bus:** 
-Power the PT2313 pin 2 with the 9v supply by removing the 5v pin from the Nano, and then soldering a wire to the empty pin that then supplies 5v directly to the LCD and the rotary encoder. It then converts the previous 5v bus to the 9v supply - i.e never connect the mute and input pushbutton with this re-configuration. Refer to the sixth photo below. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines. Note that the Nano should be removed from its socket for re-programming with this new wiring scheme. 
+Power the PT2313 pin 2 with the 9v supply by removing the 5v pin from the Nano, and then soldering a wire to the empty pin that then supplies 5v directly to the LCD and the rotary encoder. It then converts the previous 5v bus to the 9v supply - i.e never connect the mute and input pushbutton with this re-configuration. Refer to the last photo above. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines. Note that the Nano should be removed from its socket for re-programming with this new wiring scheme. 
 2. **4-Pin I2C LCD Header — Square Pad is `SCL`:**  
  Do **not** assume the square solder pad is pin 1 / `GND`. On this PCB layout, the square pad connects to **`SCL`**. Verify the full pin order (`GND`, `VCC`, `SDA`, `SCL`) against your 16x2 LCD backpack so power and ground are not reversed.
 3. **5-Pin Rotary Encoder — Swap `DT` and `CLK`:**  
