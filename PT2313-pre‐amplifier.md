@@ -9,6 +9,7 @@ Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) f
 - Adjusted interrupts to also work with the Nano Every.
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
 - Change the four bass capacitors to 180nF or 220nF - this creates a more realistic bass boost around 50Hz, for larger speakers.
+- **The next step is to fix the design mistake that routed 5v to the PT2313 supply irrespective of if it was supplied with 9v or 5v**
 
 ### Combined RP2040 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 preamplifier in the same sloped front box - refer to [**DAC**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico)
 Building details as below:
