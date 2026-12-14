@@ -5,7 +5,7 @@ AudioPT2313_Rotary_Youtube.ino [**PCBWay Project**](https://www.pcbway.com/proje
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for all the Arduino Nano + PT2313 sections and for everything else the [licenses as discussed here](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico) applies.
 
 ### Modifications (December 2026)
-- Fixed the 9 volt supply to PT2313 pin 2 by removing the 5v pin from the Nano, soldering a wire to it that supplies 5v to the LCD and the rotary encoder, and connecting the old 5v bus to the 9v supply. Refer to the last photo below. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines. Note that the Nano should be removed from its socket for re-programming with this new wiring scheme.
+- Route the 9 volt supply to PT2313 pin 2 by removing the 5v pin from the Nano, soldering a wire to it that supplies 5v to the LCD and the rotary encoder directly, and using the previous 5v bus as the new 9v supply. Refer to the sixth photo below. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines. Note that the Nano should be removed from its socket for re-programming with this new wiring scheme and the mute and input push-button PCB pads must not be used - if they are required only use the two push-button pads that are connected directly to the Nano.
 - Added an **LCD backlight toggle** menu option to the rotary encoder interface (with assistance from Google Gemini)
 - Adjusted interrupts to also work with the Nano Every.
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
