@@ -1,15 +1,15 @@
 ## PT2313 Digital Audio Processor — Modified Firmware & Wiring Notes
 
-Adapted from **"More Bass Treble and Volume! With PT2313 DSP"** by **Manoj Kumar**  
+Adapted and fixed, from the project materials in **"More Bass Treble and Volume! With PT2313 DSP"** by **Manoj Kumar**  
 AudioPT2313_Rotary_Youtube.ino [**PCBWay Project**](https://www.pcbway.com/project/shareproject/More_Bass_Treble_and_Volume_With_PT2313_DSP_a52edf95.html),  
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for all the Arduino Nano + PT2313 sections and for everything else the [licenses as discussed here](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico) applies.
 
 ### Modifications by Tobias van Dyk (2026)
+- Fixed the 9 volt supply to PT2313 pin 2 by removing the 5v pin from the Nano, soldering a wire to it that supplies 5v to the LCD and the rotary encoder, and connecting the old 5v bus to the 9v. Refer to the last photo below. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines.
 - Added an **LCD backlight toggle** menu option to the rotary encoder interface (with assistance from Google Gemini)
 - Adjusted interrupts to also work with the Nano Every.
 - A few minor other changes not documented such as adjusting the bass and treble to +14dB to -14dB.
 - Change the four bass capacitors to 180nF or 220nF - this creates a more realistic bass boost around 50Hz, for larger speakers.
-- **The next step is to fix the design mistake that routed 5v to the PT2313 supply irrespective of if it was supplied with 9v or 5v**
 
 ### Combined RP2040 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 preamplifier in the same sloped front box - refer to [**DAC**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/tree/main/DacPico)
 Building details as below:
@@ -37,9 +37,10 @@ There is also a standalone RP2350-Zero DAC as shown below with the firmware, bui
 <img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
 This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
-<img height="150" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
-<img height="150" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
-<img height="150" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
+<img height="120" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
+<img height="120" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
+<img height="120" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
+<img height="120" alt="Fixed" src="https://github.com/user-attachments/assets/9d0e61b1-03ee-489b-8fde-cc674b2d275f" />
 
 ### Required External Libraries (Install Separately)
 - [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C)
